@@ -1,0 +1,1502 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ed4b91">
+<meta name="description" content="Livra Livraria - Boxes físicos de Colleen Hoover com frete grátis para todo o Brasil.">
+
+<title>Livra | Boxes Colleen Hoover</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --pink: #ed4b91;
+    --pink-dark: #d92f79;
+    --pink-light: #fff0f6;
+    --white: #ffffff;
+    --black: #241923;
+    --gray: #77717a;
+    --border: #f1dce7;
+    --green: #168653;
+    --shadow: 0 10px 35px rgba(90,30,60,.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fffafb;
+    color: var(--black);
+    overflow-x: hidden;
+}
+
+button, input, select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 18px;
+}
+
+/* BARRA SUPERIOR */
+
+.topbar {
+    background: var(--pink-dark);
+    color: white;
+    text-align: center;
+    padding: 10px 8px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .4px;
+}
+
+/* CABEÇALHO */
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,.04);
+}
+
+.header-content {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--pink);
+    letter-spacing: -1.5px;
+}
+
+.logo span {
+    color: var(--black);
+}
+
+.header-cart {
+    background: var(--pink-light);
+    color: var(--pink-dark);
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* HERO */
+
+.hero {
+    background:
+    radial-gradient(circle at 90% 15%, #ffd4e6 0, transparent 35%),
+    linear-gradient(135deg, #fff0f6, #fff8fb 60%, #ffe2ee);
+    padding: 45px 0 40px;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: white;
+    color: var(--pink-dark);
+    padding: 8px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 17px;
+    letter-spacing: .5px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(34px, 6vw, 55px);
+    line-height: 1.08;
+    margin-bottom: 15px;
+    letter-spacing: -1px;
+}
+
+.hero h1 span {
+    color: var(--pink);
+}
+
+.hero p {
+    color: #71616b;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 450px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: var(--pink);
+    color: white;
+    padding: 15px 23px;
+    border-radius: 12px;
+    margin-top: 23px;
+    font-weight: 800;
+    font-size: 14px;
+    box-shadow: 0 8px 20px rgba(237,75,145,.25);
+    transition: .2s;
+}
+
+.hero-button:hover {
+    background: var(--pink-dark);
+    transform: translateY(-2px);
+}
+
+.hero-image {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 390px;
+    max-height: 360px;
+    object-fit: contain;
+    filter: drop-shadow(0 18px 18px rgba(80,20,50,.17));
+}
+
+/* BENEFÍCIOS */
+
+.benefits {
+    background: white;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    text-align: center;
+}
+
+.benefit {
+    font-size: 12px;
+    font-weight: 700;
+    color: #51434c;
+}
+
+.benefit strong {
+    display: block;
+    color: var(--pink-dark);
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+/* CATÁLOGO */
+
+.catalog {
+    padding: 55px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.section-heading span {
+    color: var(--pink);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin: 9px 0;
+}
+
+.section-heading p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* CONTINUA NA PARTE 2 */
+</style>
+</head>
+
+/* CARDS DOS BOXES */
+
+.products {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+    max-width: 440px;
+    margin: auto;
+}
+
+.product-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    position: relative;
+    transition: .25s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(90,30,60,.13);
+}
+
+.product-image {
+    background: linear-gradient(145deg, #fff0f6, #fce1ec);
+    height: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    position: relative;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.product-label {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: var(--pink);
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 8px 12px;
+    border-radius: 30px;
+    z-index: 2;
+}
+
+.product-info {
+    padding: 22px;
+}
+
+.product-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 6px;
+}
+
+.book-count {
+    color: var(--pink-dark);
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.product-description {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.product-features {
+    list-style: none;
+    margin-bottom: 18px;
+}
+
+.product-features li {
+    font-size: 12px;
+    padding: 6px 0;
+    color: #5d5259;
+}
+
+.product-features li::before {
+    content: "✓";
+    color: var(--green);
+    font-weight: 900;
+    margin-right: 9px;
+}
+
+.price-area {
+    border-top: 1px solid var(--border);
+    padding-top: 15px;
+}
+
+.price {
+    font-size: 31px;
+    font-weight: 800;
+    color: var(--black);
+}
+
+.price small {
+    font-size: 14px;
+}
+
+.price-note {
+    font-size: 11px;
+    color: var(--gray);
+    margin-top: 3px;
+}
+
+.buy-button {
+    display: block;
+    width: 100%;
+    background: var(--pink);
+    color: white;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 800;
+    margin-top: 17px;
+    transition: .2s;
+}
+
+.buy-button:hover {
+    background: var(--pink-dark);
+}
+
+.buy-button:active {
+    transform: scale(.98);
+}
+
+.product-card.featured {
+    border: 2px solid var(--pink);
+}
+
+.featured .product-label {
+    background: #a72d67;
+}
+
+/* SELO DE FRETE */
+
+.shipping-note {
+    text-align: center;
+    margin-top: 28px;
+    background: var(--pink-light);
+    border-radius: 14px;
+    padding: 17px;
+    color: var(--pink-dark);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* RESPONSIVIDADE */
+
+@media (min-width: 700px) {
+    .products {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 1100px;
+        align-items: stretch;
+    }
+
+    .product-image {
+        height: 250px;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 22px;
+    }
+
+    .hero p {
+        margin: auto;
+    }
+
+    .hero-image img {
+        max-height: 230px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .benefit {
+        font-size: 10px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #241923;
+    color: white;
+    text-align: center;
+    padding: 30px 18px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+footer .logo {
+    color: #ff80b4;
+    margin-bottom: 10px;
+}
+
+/* CHECKOUT - PARTE 3 */
+</style>
+
+</head>
+
+<body>
+
+<div class="topbar">
+    FRETE GRÁTIS PARA TODO O BRASIL
+</div>
+
+<header>
+    <div class="container header-content">
+        <div class="logo">livra<span>.</span></div>
+        <div class="header-cart">LIVROS FÍSICOS</div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-content">
+
+        <div class="hero-text">
+            <div class="hero-tag">EDIÇÃO ESPECIAL COLLEEN HOOVER</div>
+
+            <h1>
+                Histórias que
+                <span>merecem</span>
+                estar na sua estante.
+            </h1>
+
+            <p>
+                Escolha seu box favorito e receba livros físicos
+                selecionados para transformar seus momentos de leitura.
+                Aproveite nossas condições especiais!
+            </p>
+
+            <a href="#catalogo" class="hero-button">
+                ESCOLHER MEU BOX →
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <!-- Imagem principal ilustrativa -->
+            <img src="hero-livra.png" alt="Coleção de livros Livra"
+                 onerror="this.style.display='none'">
+        </div>
+
+    </div>
+</section>
+
+<section class="benefits">
+    <div class="container benefits-grid">
+
+        <div class="benefit">
+            <strong>✓ LIVROS FÍSICOS</strong>
+            Edições impressas
+        </div>
+
+        <div class="benefit">
+            <strong>✓ FRETE GRÁTIS</strong>
+            Todo o Brasil
+        </div>
+
+        <div class="benefit">
+            <strong>✓ PAGAMENTO PIX</strong>
+            Fácil e rápido
+        </div>
+
+    </div>
+</section>
+
+<section class="catalog" id="catalogo">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>COLEÇÃO ESPECIAL</span>
+            <h2>Escolha seu Box</h2>
+            <p>
+                Três opções para você aproveitar ainda mais
+                o universo literário de Colleen Hoover.
+            </p>
+        </div>
+
+        <div class="products">
+
+            <!-- BOX BÁSICO -->
+
+            <article class="product-card">
+
+                <div class="product-image">
+                    <div class="product-label">BOX BÁSICO</div>
+
+                    <img src="box-basico.jpg"
+                         alt="Box Básico Colleen Hoover">
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Box Básico</h3>
+
+                    <div class="book-count">
+                        03 LIVROS FÍSICOS
+                    </div>
+
+                    <p class="product-description">
+                        Uma opção especial para começar ou
+                        ampliar sua coleção de livros.
+                    </p>
+
+                    <ul class="product-features">
+                        <li>3 livros físicos</li>
+                        <li>Frete grátis</li>
+                        <li>Pagamento via Pix</li>
+                    </ul>
+
+                    <div class="price-area">
+                        <div class="price">
+                            R$ 29,90
+                        </div>
+
+                        <div class="price-note">
+                            Preço por box
+                        </div>
+
+                        <button class="buy-button"
+                                onclick="selecionarBox('basico')">
+                            QUERO MEU BOX
+                        </button>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- BOX INTERMEDIÁRIO -->
+
+            <article class="product-card featured">
+
+                <div class="product-image">
+                    <div class="product-label">MAIS ESCOLHIDO</div>
+
+                    <img src="box-intermediario.jpg"
+                         alt="Box Intermediário Colleen Hoover">
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Box Intermediário</h3>
+
+                    <div class="book-count">
+                        05 LIVROS FÍSICOS
+                    </div>
+
+                    <p class="product-description">
+                        Mais histórias, mais emoção e
+                        muito mais leitura para aproveitar.
+                    </p>
+
+                    <ul class="product-features">
+                        <li>5 livros físicos</li>
+                        <li>Frete grátis</li>
+                        <li>Pagamento via Pix</li>
+                    </ul>
+
+                    <div class="price-area">
+                        <div class="price">
+                            R$ 59,90
+                        </div>
+
+                        <div class="price-note">
+                            Preço por box
+                        </div>
+
+                        <button class="buy-button"
+                                onclick="selecionarBox('intermediario')">
+                            QUERO MEU BOX
+                        </button>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- BOX PREMIUM -->
+
+            <article class="product-card">
+
+                <div class="product-image">
+                    <div class="product-label">BOX PREMIUM</div>
+
+                    <img src="box-premium.jpg"
+                         alt="Box Premium Colleen Hoover">
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Box Premium</h3>
+
+                    <div class="book-count">
+                        10 LIVROS FÍSICOS
+                    </div>
+
+                    <p class="product-description">
+                        Nossa experiência completa para
+                        quem ama mergulhar em novas histórias.
+                    </p>
+
+                    <ul class="product-features">
+                        <li>10 livros físicos</li>
+                        <li>Frete grátis</li>
+                        <li>Pagamento via Pix</li>
+                    </ul>
+
+                    <div class="price-area">
+                        <div class="price">
+                            R$ 99,90
+                        </div>
+
+                        <div class="price-note">
+                            Preço por box
+                        </div>
+
+                        <button class="buy-button"
+                                onclick="selecionarBox('premium')">
+                            QUERO MEU BOX
+                        </button>
+                    </div>
+
+                </div>
+            </article>
+
+        </div>
+
+        <div class="shipping-note">
+            FRETE GRÁTIS PARA TODO O BRASIL
+            <br>
+            Seus livros físicos chegam até você!
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <div class="logo">livra.</div>
+    <p>Uma nova história começa com um livro.</p>
+    <p>Livra Livraria © 2026 - Todos os direitos reservados.</p>
+</footer>
+</body>
+</html>
+
+<style>
+/* CHECKOUT LIVRA */
+
+.checkout-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(25, 12, 21, .72);
+    padding: 15px;
+    overflow-y: auto;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.checkout-overlay.active {
+    display: flex;
+}
+
+.checkout-box {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    margin: 25px auto;
+    border-radius: 20px;
+    padding: 25px;
+    position: relative;
+    animation: checkoutIn .25s ease;
+}
+
+@keyframes checkoutIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.checkout-close {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    border: none;
+    background: #f8eaf0;
+    color: #8c3159;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.checkout-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    margin: 5px 35px 8px 0;
+}
+
+.checkout-subtitle {
+    color: #82747d;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.checkout-product {
+    background: #fff1f6;
+    border: 1px solid #f4d6e3;
+    border-radius: 13px;
+    padding: 16px;
+    margin-bottom: 22px;
+}
+
+.checkout-product strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.checkout-product span {
+    color: #a52f69;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.checkout-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+}
+
+.checkout-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.checkout-field.full {
+    grid-column: 1 / -1;
+}
+
+.checkout-field label {
+    font-size: 12px;
+    font-weight: 800;
+    color: #40323b;
+}
+
+.checkout-field input,
+.checkout-field select {
+    width: 100%;
+    border: 1px solid #e8dce2;
+    border-radius: 10px;
+    padding: 13px;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    background: #fff;
+}
+
+.checkout-field input:focus,
+.checkout-field select:focus {
+    border-color: #d94f91;
+    box-shadow: 0 0 0 3px rgba(217,79,145,.10);
+}
+
+.checkout-section-title {
+    grid-column: 1 / -1;
+    font-size: 14px;
+    font-weight: 900;
+    margin-top: 10px;
+    padding-bottom: 9px;
+    border-bottom: 1px solid #f0e5eb;
+}
+
+.checkout-total {
+    margin-top: 22px;
+    background: #292029;
+    color: white;
+    padding: 18px;
+    border-radius: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.checkout-total span {
+    font-size: 13px;
+}
+
+.checkout-total strong {
+    font-size: 23px;
+}
+
+.checkout-submit {
+    width: 100%;
+    background: #d94f91;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 16px;
+    font-weight: 900;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 17px;
+}
+
+.checkout-submit:hover {
+    background: #b93676;
+}
+
+.checkout-security {
+    text-align: center;
+    color: #8c7d85;
+    font-size: 11px;
+    margin-top: 13px;
+    line-height: 1.6;
+}
+
+@media(max-width: 480px) {
+    .checkout-box {
+        padding: 20px 16px;
+        margin: 8px auto;
+    }
+
+    .checkout-form {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-field.full {
+        grid-column: auto;
+    }
+
+    .checkout-section-title {
+        grid-column: auto;
+    }
+}
+</style>
+
+<!-- JANELA DE CHECKOUT -->
+
+<div class="checkout-overlay" id="checkoutOverlay">
+    <div class="checkout-box">
+
+        <button class="checkout-close"
+                type="button"
+                onclick="fecharCheckout()">×</button>
+
+        <h2 class="checkout-title">Finalize seu pedido</h2>
+
+        <p class="checkout-subtitle">
+            Preencha seus dados para receber seus livros em casa.
+        </p>
+
+        <div class="checkout-product">
+            <strong id="checkoutProductName">Seu box Livra</strong>
+            <span id="checkoutProductPrice">R$ 0,00</span>
+        </div>
+
+        <form id="checkoutForm">
+
+            <div class="checkout-form">
+
+                <div class="checkout-section-title">
+                    SEUS DADOS
+                </div>
+
+                <div class="checkout-field full">
+                    <label for="clienteNome">Nome completo *</label>
+                    <input id="clienteNome" name="nome"
+                           type="text" autocomplete="name"
+                           placeholder="Digite seu nome completo" required>
+                </div>
+
+                <div class="checkout-field">
+                    <label for="clienteCpf">CPF *</label>
+                    <input id="clienteCpf" name="cpf"
+                           type="text" inputmode="numeric"
+                           maxlength="14" placeholder="000.000.000-00"
+                           required>
+                </div>
+
+                <div class="checkout-field">
+                    <label for="clienteTelefone">WhatsApp *</label>
+                    <input id="clienteTelefone" name="telefone"
+                           type="tel" inputmode="tel"
+                           placeholder="(00) 00000-0000"
+                           required>
+                </div>
+
+                <div class="checkout-section-title">
+                    ENDEREÇO DE ENTREGA
+                </div>
+
+                <div class="checkout-field">
+                    <label for="clienteCep">CEP *</label>
+                    <input id="clienteCep" name="cep"
+                           type="text" inputmode="numeric"
+                           maxlength="9" placeholder="00000-000"
+                           required>
+                </div>
+
+                <div class="checkout-field">
+                    <label for="clienteEstado">Estado *</label>
+                    <input id="clienteEstado" name="estado"
+                           type="text" maxlength="2"
+                           placeholder="Ex.: GO" required>
+                </div>
+
+                <div class="checkout-field full">
+                    <label for="clienteRua">Rua / Avenida *</label>
+                    <input id="clienteRua" name="rua"
+                           type="text" autocomplete="street-address"
+                           placeholder="Nome da rua ou avenida" required>
+                </div>
+
+                <div class="checkout-field">
+                    <label for="clienteNumero">Número *</label>
+                    <input id="clienteNumero" name="numero"
+                           type="text" placeholder="Número" required>
+                </div>
+
+                <div class="checkout-field">
+                    <label for="clienteComplemento">Complemento</label>
+                    <input id="clienteComplemento" name="complemento"
+                           type="text" placeholder="Apto, casa, bloco...">
+                </div>
+
+                <div class="checkout-field">
+                    <label for="clienteBairro">Bairro *</label>
+                    <input id="clienteBairro" name="bairro"
+                           type="text" placeholder="Seu bairro" required>
+                </div>
+
+                <div class="checkout-field">
+                    <label for="clienteCidade">Cidade *</label>
+                    <input id="clienteCidade" name="cidade"
+                           type="text" placeholder="Sua cidade" required>
+                </div>
+
+                <div class="checkout-field full">
+                    <label for="clienteReferencia">Ponto de referência</label>
+                    <input id="clienteReferencia" name="referencia"
+                           type="text" placeholder="Próximo a... (opcional)">
+                </div>
+
+            </div>
+
+            <div class="checkout-total">
+                <span>Total do pedido<br>Frete grátis</span>
+                <strong id="checkoutTotal">R$ 0,00</strong>
+            </div>
+
+            <button class="checkout-submit" type="submit">
+                CONTINUAR PARA PAGAMENTO PIX
+            </button>
+
+            <p class="checkout-security">
+                Confira seus dados antes de continuar.
+                O pagamento será realizado via Pix.
+            </p>
+
+        </form>
+
+    </div>
+</div>
+
+<script>
+/* PRODUTOS E SELEÇÃO */
+
+const produtosLivra = {
+    basico: {
+        nome: "Box Básico Colleen Hoover",
+        livros: 3,
+        preco: 29.90
+    },
+
+    intermediario: {
+        nome: "Box Intermediário Colleen Hoover",
+        livros: 5,
+        preco: 59.90
+    },
+
+    premium: {
+        nome: "Box Premium Colleen Hoover",
+        livros: 10,
+        preco: 99.90
+    }
+};
+
+let boxSelecionado = null;
+
+function formatarReal(valor) {
+    return valor.toLocaleString("pt-BR", {
+        style: "currency",
+        currency: "BRL"
+    });
+}
+
+function selecionarBox(tipo) {
+    const produto = produtosLivra[tipo];
+
+    if (!produto) return;
+
+    boxSelecionado = produto;
+
+    document.getElementById("checkoutProductName").textContent =
+        produto.nome + " — " + produto.livros + " livros";
+
+    document.getElementById("checkoutProductPrice").textContent =
+        formatarReal(produto.preco);
+
+    document.getElementById("checkoutTotal").textContent =
+        formatarReal(produto.preco);
+
+    document.getElementById("checkoutOverlay").classList.add("active");
+
+    document.body.style.overflow = "hidden";
+}
+
+function fecharCheckout() {
+    document.getElementById("checkoutOverlay").classList.remove("active");
+    document.body.style.overflow = "";
+}
+
+document.getElementById("checkoutOverlay").addEventListener("click", function(event) {
+    if (event.target === this) {
+        fecharCheckout();
+    }
+});
+
+/* MÁSCARAS DOS CAMPOS */
+
+document.getElementById("clienteCpf").addEventListener("input", function() {
+    let v = this.value.replace(/\D/g, "").slice(0, 11);
+    v = v.replace(/(\d{3})(\d)/, "$1.$2");
+    v = v.replace(/(\d{3})(\d)/, "$1.$2");
+    v = v.replace(/(\d{3})(\d{1,2})$/, "$1-$2");
+    this.value = v;
+});
+
+document.getElementById("clienteTelefone").addEventListener("input", function() {
+    let v = this.value.replace(/\D/g, "").slice(0, 11);
+
+    if (v.length > 10) {
+        v = v.replace(/^(\d{2})(\d{5})(\d{4})$/, "($1) $2-$3");
+    } else if (v.length > 6) {
+        v = v.replace(/^(\d{2})(\d{4})(\d{0,4})$/, "($1) $2-$3");
+    } else if (v.length > 2) {
+        v = v.replace(/^(\d{2})(\d+)/, "($1) $2");
+    }
+
+    this.value = v;
+});
+
+document.getElementById("clienteCep").addEventListener("input", function() {
+    let v = this.value.replace(/\D/g, "").slice(0, 8);
+    if (v.length > 5) v = v.replace(/^(\d{5})(\d{1,3})$/, "$1-$2");
+    this.value = v;
+});
+
+/* BUSCA AUTOMÁTICA DO CEP */
+
+document.getElementById("clienteCep").addEventListener("blur", async function() {
+    const cep = this.value.replace(/\D/g, "");
+
+    if (cep.length !== 8) return;
+
+    try {
+        const resposta = await fetch("https://viacep.com.br/ws/" + cep + "/json/");
+        const dados = await resposta.json();
+
+        if (dados.erro) {
+            alert("CEP não encontrado. Confira o número digitado.");
+            return;
+        }
+
+        document.getElementById("clienteRua").value = dados.logradouro || "";
+        document.getElementById("clienteBairro").value = dados.bairro || "";
+        document.getElementById("clienteCidade").value = dados.localidade || "";
+        document.getElementById("clienteEstado").value = dados.uf || "";
+
+        document.getElementById("clienteNumero").focus();
+
+    } catch (erro) {
+        console.log("Não foi possível consultar o CEP.");
+    }
+});
+
+/* ENVIO DO FORMULÁRIO - CONTINUA NA PARTE 4 */
+</script>
+
+<script>
+/* CONFIGURAÇÕES DA LIVRA */
+
+const CONFIG_LIVRA = {
+    chavePix: "49846131000183",
+    nomeRecebedor: "LIVRA LIVRARIA",
+    cidadeRecebedor: "GOIANIA"
+};
+
+/* FUNÇÕES PIX */
+
+function campoPix(id, valor) {
+    const tamanho = String(valor).length.toString().padStart(2, "0");
+    return id + tamanho + valor;
+}
+
+function crc16Pix(payload) {
+    let crc = 0xFFFF;
+
+    for (let i = 0; i < payload.length; i++) {
+        crc ^= payload.charCodeAt(i) << 8;
+
+        for (let j = 0; j < 8; j++) {
+            if (crc & 0x8000) {
+                crc = (crc << 1) ^ 0x1021;
+            } else {
+                crc <<= 1;
+            }
+
+            crc &= 0xFFFF;
+        }
+    }
+
+    return crc.toString(16).toUpperCase().padStart(4, "0");
+}
+
+function gerarPix(valor) {
+    const chave = CONFIG_LIVRA.chavePix;
+    const nome = CONFIG_LIVRA.nomeRecebedor
+        .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+        .substring(0, 25).toUpperCase();
+
+    const cidade = CONFIG_LIVRA.cidadeRecebedor
+        .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+        .substring(0, 15).toUpperCase();
+
+    const valorFormatado = Number(valor).toFixed(2);
+
+    const merchantAccount =
+        campoPix("00", "BR.GOV.BCB.PIX") +
+        campoPix("01", chave);
+
+    const additionalData = campoPix("05", "***");
+
+    let payload =
+        campoPix("00", "01") +
+        campoPix("26", merchantAccount) +
+        campoPix("52", "0000") +
+        campoPix("53", "986") +
+        campoPix("54", valorFormatado) +
+        campoPix("58", "BR") +
+        campoPix("59", nome) +
+        campoPix("60", cidade) +
+        campoPix("62", additionalData) +
+        "6304";
+
+    return payload + crc16Pix(payload);
+}
+
+/* PROCESSAMENTO DO PEDIDO */
+
+document.getElementById("checkoutForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    if (!boxSelecionado) {
+        alert("Selecione um box antes de continuar.");
+        return;
+    }
+
+    const dados = {
+        nome: document.getElementById("clienteNome").value.trim(),
+        cpf: document.getElementById("clienteCpf").value.trim(),
+        telefone: document.getElementById("clienteTelefone").value.trim(),
+        cep: document.getElementById("clienteCep").value.trim(),
+        estado: document.getElementById("clienteEstado").value.trim(),
+        rua: document.getElementById("clienteRua").value.trim(),
+        numero: document.getElementById("clienteNumero").value.trim(),
+        complemento: document.getElementById("clienteComplemento").value.trim(),
+        bairro: document.getElementById("clienteBairro").value.trim(),
+        cidade: document.getElementById("clienteCidade").value.trim(),
+        referencia: document.getElementById("clienteReferencia").value.trim()
+    };
+
+    if (!dados.nome || !dados.cpf || !dados.telefone ||
+        !dados.cep || !dados.estado || !dados.rua ||
+        !dados.numero || !dados.bairro || !dados.cidade) {
+        alert("Preencha todos os campos obrigatórios.");
+        return;
+    }
+
+    if (dados.cpf.replace(/\D/g, "").length !== 11) {
+        alert("Confira o CPF informado.");
+        return;
+    }
+
+    const pix = gerarPix(boxSelecionado.preco);
+
+    document.getElementById("checkoutOverlay").classList.remove("active");
+
+    mostrarPagamento(dados, pix);
+});
+
+/* TELA DE PAGAMENTO */
+
+function mostrarPagamento(dados, pix) {
+    const produto = boxSelecionado;
+
+    document.getElementById("telaPagamento")?.remove();
+
+    const tela = document.createElement("div");
+    tela.id = "telaPagamento";
+    tela.className = "checkout-overlay active";
+
+    tela.innerHTML = `
+        <div class="checkout-box">
+
+            <button class="checkout-close"
+                    type="button"
+                    onclick="fecharPagamento()">×</button>
+
+            <div style="text-align:center;margin-bottom:20px;">
+                <div style="font-size:38px;margin-bottom:8px;">♡</div>
+                <h2 class="checkout-title" style="margin:0;">
+                    Quase lá!
+                </h2>
+                <p class="checkout-subtitle" style="margin-top:8px;">
+                    Seu pedido foi preparado. Finalize o pagamento via Pix.
+                </p>
+            </div>
+
+            <div class="checkout-product">
+                <strong>${escaparHTML(produto.nome)}</strong>
+                <span>${produto.livros} livros físicos · Frete grátis</span>
+                <div style="font-size:25px;font-weight:900;margin-top:12px;">
+                    ${formatarReal(produto.preco)}
+                </div>
+            </div>
+
+            <h3 style="font-size:15px;margin-bottom:10px;">
+                Pix copia e cola
+            </h3>
+
+            <div style="
+                background:#f8f2f5;
+                border:1px solid #eadde4;
+                padding:13px;
+                border-radius:10px;
+                font-size:11px;
+                line-height:1.6;
+                overflow-wrap:anywhere;
+                color:#55444e;
+                margin-bottom:12px;
+            " id="codigoPix">${pix}</div>
+
+            <button type="button"
+                    class="checkout-submit"
+                    style="margin-top:0;"
+                    onclick="copiarPix()">
+                COPIAR CÓDIGO PIX
+            </button>
+
+            <div style="
+                background:#fff5e9;
+                border:1px solid #f3dfc4;
+                border-radius:12px;
+                padding:15px;
+                margin-top:18px;
+                font-size:12px;
+                line-height:1.7;
+                color:#72522e;
+            ">
+                <strong>Importante:</strong><br>
+                Confira o valor e o nome do recebedor no aplicativo
+                do seu banco antes de confirmar o Pix.
+            </div>
+
+            <div style="
+                margin-top:20px;
+                border-top:1px solid #eee2e8;
+                padding-top:17px;
+            ">
+                <strong style="font-size:14px;">Dados de entrega</strong>
+
+                <p style="font-size:12px;line-height:1.8;color:#6f626a;margin-top:8px;">
+                    <strong>Nome:</strong> ${escaparHTML(dados.nome)}<br>
+                    <strong>Telefone:</strong> ${escaparHTML(dados.telefone)}<br>
+                    <strong>Endereço:</strong>
+                    ${escaparHTML(dados.rua)}, ${escaparHTML(dados.numero)}<br>
+                    ${escaparHTML(dados.complemento)}<br>
+                    ${escaparHTML(dados.bairro)} -
+                    ${escaparHTML(dados.cidade)}/${escaparHTML(dados.estado)}<br>
+                    <strong>CEP:</strong> ${escaparHTML(dados.cep)}
+                </p>
+            </div>
+
+            <button type="button"
+                    class="checkout-submit"
+                    style="background:#292029;"
+                    onclick="enviarPedidoLivra()">
+                ENVIAR MEU PEDIDO
+            </button>
+
+            <p class="checkout-security">
+                O pedido será encaminhado para atendimento.
+                O envio depende da confirmação do pagamento.
+            </p>
+
+        </div>
+    `;
+
+    document.body.appendChild(tela);
+    document.body.style.overflow = "hidden";
+
+    window.dadosPedidoLivra = dados;
+    window.pixPedidoLivra = pix;
+}
+
+function escaparHTML(valor) {
+    return String(valor).replace(/[&<>"']/g, function(caractere) {
+        return {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#039;"
+        }[caractere];
+    });
+}
+
+function fecharPagamento() {
+    document.getElementById("telaPagamento")?.remove();
+    document.body.style.overflow = "";
+}
+
+async function copiarPix() {
+    const codigo = window.pixPedidoLivra;
+
+    try {
+        await navigator.clipboard.writeText(codigo);
+        alert("Código Pix copiado! Agora é só colar no aplicativo do seu banco.");
+    } catch (erro) {
+        const campo = document.createElement("textarea");
+        campo.value = codigo;
+        document.body.appendChild(campo);
+        campo.select();
+        document.execCommand("copy");
+        campo.remove();
+        alert("Código Pix copiado!");
+    }
+}
+
+/* ENVIAR PEDIDO PARA WHATSAPP */
+
+function enviarPedidoLivra() {
+    const dados = window.dadosPedidoLivra;
+    const produto = boxSelecionado;
+
+    if (!dados || !produto) {
+        alert("Não foi possível localizar os dados do pedido.");
+        return;
+    }
+
+    const mensagem =
+`Olá! Quero finalizar meu pedido na Livra Livraria.
+
+PRODUTO: ${produto.nome}
+QUANTIDADE: ${produto.livros} livros físicos
+VALOR: ${formatarReal(produto.preco)}
+FRETE: GRÁTIS
+
+DADOS DO CLIENTE:
+Nome: ${dados.nome}
+CPF: ${dados.cpf}
+WhatsApp: ${dados.telefone}
+
+ENDEREÇO:
+${dados.rua}, ${dados.numero}
+Complemento: ${dados.complemento || "Não informado"}
+Bairro: ${dados.bairro}
+Cidade: ${dados.cidade} - ${dados.estado}
+CEP: ${dados.cep}
+Referência: ${dados.referencia || "Não informado"}
+
+Estou encaminhando meu pedido para confirmação.`;
+
+    /*
+      SUBSTITUA O NÚMERO ABAIXO PELO WHATSAPP
+      OFICIAL DE ATENDIMENTO DA LIVRA.
+      Use DDI + DDD + número, somente números.
+    */
+
+    const whatsappLivra = "5500000000000";
+
+    if (whatsappLivra === "5500000000000") {
+        alert("O site está pronto, mas falta configurar o WhatsApp oficial da Livra no código.");
+        return;
+    }
+
+    const url = "https://wa.me/" + whatsappLivra +
+        "?text=" + encodeURIComponent(mensagem);
+
+    window.open(url, "_blank");
+}
+
+/* FIM DO SISTEMA LIVRA */
+</script>
+
+</body>
+</html>
